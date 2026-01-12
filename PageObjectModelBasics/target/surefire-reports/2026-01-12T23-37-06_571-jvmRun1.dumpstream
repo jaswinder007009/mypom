@@ -1,0 +1,6 @@
+# Created at 2026-01-12T23:37:33.421
+java.net.ConnectException: Failed to connect to localhost/[0:0:0:0:0:0:0:1]:7665
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'eximacb022s-MacBook-Air.local', ip: 'fe80:0:0:0:ec:33:1f1d:8164%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.1', java.version: '21.0.7'
+Driver info: driver.version: RemoteWebDriver
+
